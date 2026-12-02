@@ -4,9 +4,9 @@ channels:
   - bioconda
   - nodefaults
 dependencies:
-  - biobb_mem==5.3.0
-  - biobb_io==5.3.1
-  - biobb_analysis==5.3.0
+  - biobb_mem==5.4.0
+  - biobb_io==5.4.0
+  - biobb_analysis==5.4.0
   - anywidget
   - plotly
   # ambertools 26 ships a dangling bin/amber.conda symlink that crashes
